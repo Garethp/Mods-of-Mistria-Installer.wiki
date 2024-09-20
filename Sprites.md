@@ -9,6 +9,7 @@
 - Sprites use padding (empty space around the texture) to ensure the correct placement of the object in game.
 - Sprites can be found in the data.win file. You can access this file by using external tools like UndertaleModTool.
 - Every sprites of the game for 0.11.7 have been compiled and organized by Shugar here (link).
+- Sprites shown on-screen have a hierarchy in the order in which they appear. It is called Depth (to be verified).
 
 ## Basic cosmetic knowledge
 
@@ -18,3 +19,11 @@
   - A ui icon. This is the sprite used in the inventory and journal to represent the cosmetic.
   - A ui outline. This is simply the ui icon but in white, with one more row of pixel all around.
   - A [lut](https://github.com/Garethp/Mods-of-Mistria-Installer/wiki/lut). This is the file that defines the possible color of your cosmetic in-game, aka the palettes.
+
+Example with the Angel clip cosmetic : 
+- the variant _10 of the animation file : ![spr_player_head_clips_angel_wing_head_gear_10](https://github.com/user-attachments/assets/064fa7e3-b034-43bb-a334-47c20723c847)
+- the variant _11 of the animation file : ![spr_player_head_clips_angel_wing_head_gear_11](https://github.com/user-attachments/assets/c9155979-4bc8-4fbc-b8ef-6e927ab6bab4)
+- the ui icon : ![spr_ui_item_wearable_head_clips_angel_wing_outline_0](https://github.com/user-attachments/assets/aeca1f97-eea4-4211-bb82-6a902f6e3255)
+- the ui outline : ![spr_ui_item_wearable_head_clips_angel_wing_outline_0](https://github.com/user-attachments/assets/bc511432-3a60-4588-b0f8-a5714310bb4b)
+- the lut (this long bar, yes) : ![spr_player_head_clips_angel_wing_lut_0](https://github.com/user-attachments/assets/0d66a0a5-ef35-4ef0-8403-c4e3d374945c)
+
