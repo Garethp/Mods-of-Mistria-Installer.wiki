@@ -2,7 +2,7 @@ Welcome to the Mods-of-Mistria-Installer wiki!
 
 In here you will find informations about how to make your own mods using MOMI.
 
-#Cosmetic Mods
+# Cosmetic Mods
 
 Cosmetic mods are the simplest kind of mod you could do with the current state of MOMI. Here are a few things you should know before starting your own cosmetic mod.
 You will need : 
