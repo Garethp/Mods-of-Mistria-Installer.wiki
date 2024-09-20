@@ -23,7 +23,7 @@
 Example with the Angel clip cosmetic : 
 - the variant _10 of the animation file : ![spr_player_head_clips_angel_wing_head_gear_10](https://github.com/user-attachments/assets/064fa7e3-b034-43bb-a334-47c20723c847)
 - the variant _11 of the animation file : ![spr_player_head_clips_angel_wing_head_gear_11](https://github.com/user-attachments/assets/c9155979-4bc8-4fbc-b8ef-6e927ab6bab4)
-- the ui icon : ![spr_ui_item_wearable_head_clips_angel_wing_outline_0](https://github.com/user-attachments/assets/aeca1f97-eea4-4211-bb82-6a902f6e3255)
+- the ui icon : ![spr_ui_item_wearable_head_clips_angel_wing_0](https://github.com/user-attachments/assets/d3ada1a5-5b2b-452c-8657-5f782355149d)
 - the ui outline : ![spr_ui_item_wearable_head_clips_angel_wing_outline_0](https://github.com/user-attachments/assets/bc511432-3a60-4588-b0f8-a5714310bb4b)
 - the lut (this long bar, yes) : ![spr_player_head_clips_angel_wing_lut_0](https://github.com/user-attachments/assets/0d66a0a5-ef35-4ef0-8403-c4e3d374945c)
 
