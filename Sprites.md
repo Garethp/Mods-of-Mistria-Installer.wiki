@@ -8,7 +8,7 @@
 - Sprite textures should be in png format (haven't tried anything else)
 - Sprites use padding (empty space around the texture) to ensure the correct placement of the object in game.
 - Sprites can be found in the data.win file. You can access this file by using external tools like UndertaleModTool.
-- Every sprites of the game for 0.11.7 have been compiled and organized by Shugar here (link).
+- Every sprites of the game for 0.11.7 have been compiled and organized by Shugar [here](https://cdn.discordapp.com/attachments/1274943515679391828/1284181137672896623/ShugarsOrganizedSprites0117.zip?ex=66eeece2&is=66ed9b62&hm=ec4b44ad0b2afcbf8ae415ecad333da2fe4c4a82b57003b28f6bb2558aa6647f&).
 - Sprites shown on-screen have a hierarchy in the order in which they appear. It is called Depth (to be verified).
 
 ## Basic cosmetic knowledge
