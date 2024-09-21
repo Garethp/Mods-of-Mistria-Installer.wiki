@@ -24,3 +24,23 @@
 
 
 ## Extensive knowledge
+
+Your cosmetic appears all black in game ? You probably messed up the lut. To fix that, follow this guide to find which rows to color on the lut :
+- Download alpacca's lut testing image : ![image](https://github.com/user-attachments/assets/4c9da9bc-57b8-46c3-8565-608d50c4d622)
+- Replace the lut of your cosmetic with this one
+- Run MOMI once to update the mod in your game
+- Paste a front view of your mod in your art program
+- In-game, wear the first palette of the cosmetic and take a screeshot of the player character wearing it, paste that screenshot in your art program
+- Wear the second palette of the cosmetic and repeat the process
+- You should have this : (do not mix the first palette and second palette) ![image](https://github.com/user-attachments/assets/3b90c056-9cf4-43f0-b717-95358a66fa04)
+    > (The first testing palette turning all red is a pure coincidence)
+- Next, create a little table to note what the colors of the base sprites are replaced by in the two palettes (this is the square table on the right of the sprites)
+- Then, find the lines on the testing lut that corresponds to the two colors that the testing palette used
+- You can now color this whole row with the color of the base sprite !
+- Now that you found the important rows, you can color everything else back to black
+- Your lut is ready for the palette making. You can change the size of the image, by adding as many columns to the right as you want more palette, and you can change the colors on those columns however you want :)
+- Here is another example made by alpacca, where the first sprite isn't all red : ![image](https://github.com/user-attachments/assets/170577df-963d-4901-834b-7679dee19dfb)
+
+
+
+
