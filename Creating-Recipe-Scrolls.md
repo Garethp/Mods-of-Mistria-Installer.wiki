@@ -24,10 +24,10 @@ This will create the consumable recipe scroll that will add your furniture set o
 
 * `name` The display name of the item. You may use a localization key here if you wish.
 * `description` The items description. You may use a localization key here if you wish.
-*`icon_sprite` The sprite of the item shown in the shop and inventory.
-*`soulbound` Makes the item registerable, how it adds the recipes to your list.
-*`set_unlock` The furniture tag that the scroll will unlock. Make sure it is unique to the specific furniture you want to unlock.
-*`tags` The "scroll" tag marks it as a recipe scroll, and the "blacklist_popup" tag _____.
-*`value` The cost of the scroll when buying from a store.
+* `icon_sprite` The sprite of the item shown in the shop and inventory.
+* `soulbound` Makes the item registerable, how it adds the recipes to your list.
+* `set_unlock` The furniture tag that the scroll will unlock. Make sure it is unique to the specific furniture you want to unlock.
+* `tags` The "scroll" tag marks it as a recipe scroll, and the "blacklist_popup" tag _____.
+* `value` The cost of the scroll when buying from a store.
 
 Place the item id ("witchy_garden_scroll_bundle") in your desired store file and you're good to go!
