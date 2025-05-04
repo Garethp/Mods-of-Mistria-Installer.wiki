@@ -1,6 +1,3 @@
-This section will explain how to make new crops using a modified version of data found in the game's fiddle file.
-
-
 # Scroll Item
 The first step is to make the item that will be the scroll.
 
