@@ -15,7 +15,7 @@ version = "1.0.0"
 minInstallerVersion = "0.13.1"
 ```
 
-The `minInstallerVersion` should be the minimum version that your mod can be installed with MOMI (as opposed to the version of FoM). If you're not sure which to say, just use the latest stable build version of MOMI.
+The `minInstallerVersion` should be the minimum version that your mod can be installed with MOMI (as opposed to the version of FoM). If you're not sure which to say, just use the latest stable build version of MOMI. The earliest version of MOMI compatible with the `maybe` engine change is `0.12.0`.
 
 ## Making Your Changes
 Once you have a manifest file, the next step is to add another file to define the changes you'll be making. Whether you want to [replace sprites](https://github.com/Garethp/Mods-of-Mistria-Installer/wiki/2.-Sprites#replacing-sprites), [add new outfits](https://github.com/Garethp/Mods-of-Mistria-Installer/wiki/3.-Player-Outfits-(Cosmetics)), translate the game's text or add new quests into the game you'll need to define more TOML files that define what you want to change in the game. What files, and their formats, will depend on what you're changing but they are largely all based around adding TOML files to specific folders. For example, if you want to replace or add sprites to Fields of Mistria you'll create TOML files in the `sprites/` folder.
